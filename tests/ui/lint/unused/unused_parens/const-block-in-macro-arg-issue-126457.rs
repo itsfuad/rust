@@ -27,9 +27,9 @@ fn main() {
     let _ = expr!((const { 0 }));
     let _ = expr_2021!((const { 0 }));
     let _ = call!((const { 0 }));
-    let _ = expr!((const { 1i32 }.abs())); //~ WARN unnecessary parentheses around assigned value
-    let _ = expr!((const { (1, 2) }.0)); //~ WARN unnecessary parentheses around assigned value
-    let _ = expr!((const { 0 }..5)); //~ WARN unnecessary parentheses around assigned value
+    let _ = expr!((const { 1i32 }.abs()));
+    let _ = expr!((const { (1, 2) }.0));
+    let _ = expr!((const { 0 }..5));
 
     // These don't start with a const block, so they should still warn.
     let _ = expr!((0)); //~ WARN unnecessary parentheses around assigned value
